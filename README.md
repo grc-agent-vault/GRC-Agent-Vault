@@ -1,37 +1,53 @@
-## Hi there 👋
-### Hi there, I'm Maryam Malik 👋
+# Hi, I'm Maryam Malik 👋
 
-* **🔭 I’m currently studying:** BS Cyber Security at Air University, Islamabad.
-* **🌱 I’m currently mastering:** GRC Frameworks (ISO 27001, NIST AI RMF, ISO 42001), Cloud Security (Azure/AWS), and Python Automation.
-* **🚀 I’m building:** **Axofence** — The audit-ready evidence layer for companies deploying Large Language Models (LLMs).
-* **📫 How to reach me:** [Insert your LinkedIn URL]
-* **⚡ Fun fact:** I use deterministic hash-chained ledgers and compliance-as-code principles instead of relying on LLM guesswork.
+**Cloud Security → AI Security engineer in training.** BS Cyber Security @ Air University, Islamabad. Building and documenting everything in public.
 
----
-
-### **🛠️ Technical Stack & Tools**
-* **Governance & Standards:** ISO/IEC 27001, NIST AI RMF 1.0, ISO/IEC 42001, EU AI Act.
-* **Security Operations & Cloud:** Microsoft Azure (SC-900/AZ-900), AWS Security, Linux (CLI), SQL, Python.
-* **Automation & Engineering:** n8n, Claude API, REST APIs, Git & GitHub.
+- 🔭 **Right now:** Semester 1, and deep in a 90-day Python challenge — one small tool at a time, no tutorials on exam day.
+- 🌱 **Learning:** Python · Linux · AWS free-tier (hands-on labs) · OWASP GenAI / LLM Top 10 · TryHackMe
+- 🚀 **Building toward:** **Axofence** — an AI-security testing platform for small companies deploying LLMs: automated scans against real attack classes, with audit-ready evidence packs. University project first; everything else is earned by gates, not hype.
+- ✍️ **I write daily:** what I learned, what I built, what broke. X for the daily log, LinkedIn for the weekly recap.
+- 📫 **Reach me:** [LinkedIn](INSERT-LINKEDIN-URL) · [X](INSERT-X-URL)
+- ⚡ **Fun fact:** I was a pre-medical student who walked away from medicine, found building things through Python, and never looked back.
 
 ---
 
-### **📊 Roadmap & Certifications**
-* **2026:** Google Cybersecurity Certificate + Python Automations.
-* **2027:** CompTIA Security+ (SY0-701) + SC-900 & ISO 27001 Lead Auditor prep.
-* **2028:** IAPP AIGP, ISO 42001 Lead Auditor, & Axofence v0.1 Private Beta launch.
-* **2029:** CISA Certification & Axofence v1.0 Public Launch ($3k-$6k MRR target).
-<!--
-**grc-agent-vault/GRC-Agent-Vault** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Project Pipeline
 
-Here are some ideas to get you started:
+| Project | What it is | Status |
+|---|---|---|
+| **First AWS Lab** | Static site on S3 with least-privilege IAM, Python automation, GuardDuty monitoring — fully documented | 🔜 Nov–Dec 2026 |
+| **Shield-LLM** | A prompt-injection firewall: filters and flags adversarial inputs to LLM apps, tested against the OWASP GenAI attack list | 🗓️ 2027 |
+| **Sentinel-Bot** | An AI log-triage agent: ingests cloud/security logs, triages with an LLM, writes analyst-style incident summaries | 🗓️ 2027–28 |
+| **Axofence v0.1** | The main event — LLM security scanning + evidence packs for SMBs | 🗓️ 2028–29 (also my Final Year Project) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Every project ships with a public write-up. If the repo is empty, the write-up isn't done — that's the rule.
+
+---
+
+## 📜 Certification Roadmap
+
+| When | Credential |
+|---|---|
+| 2026 | Google Cybersecurity Certificate · TryHackMe paths · Anthropic Academy |
+| Late 2027 | CompTIA Security+ (SY0-701) |
+| 2028 | AWS Solutions Architect – Associate |
+| 2028–29 | AWS Security – Specialty |
+| ~2029 | CKA → CKS (Kubernetes security) |
+| 2029–30 | HashiCorp Terraform Associate |
+
+Skills over paper: the certs mark the path, the repos prove it.
+
+---
+
+## 🧰 Tools I work with
+
+`Python` · `Linux CLI` · `Git & GitHub` · `AWS (free tier)` · `n8n` · `Claude API` · `SQL`
+
+---
+
+## 🧭 Principles
+
+1. **Build in public** — the log is the proof.
+2. **Evidence over enthusiasm** — no claim without an artifact behind it.
+3. **Depth over collecting** — one cloud, one lane, mastered.
 -->
